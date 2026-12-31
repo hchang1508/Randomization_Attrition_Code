@@ -1,0 +1,4 @@
+case,label,ri_p_grid,ri_p_above,grid,source
+capital,Business capital,0.28,0.27,0.01,"no rejection at level 0.27 (r1>=r0, candidate 756, p 0.269; run of 2026-12-20); rejection at 0.28 under both directions (r1>=r0 finished 2026-12-22, r1<=r0 job 63361218_1); capital_pvalue_grid_010.json"
+profit,Weekly business profit,0.19,0.18,0.01,"no rejection at level 0.18 (r1>=r0, candidate 740, p 0.179; run of 2026-12-20); rejection at 0.19 under both directions (r1>=r0 finished 2026-12-22, r1<=r0 job 63361218_2); profit_pvalue_grid_010.json"
+log_income,Log monthly household income,0.14,0.13,0.01,p-value search job log (Dec 2026)

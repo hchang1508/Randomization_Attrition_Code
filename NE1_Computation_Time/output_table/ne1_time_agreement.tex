@@ -1,0 +1,31 @@
+%% Requires \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Computation time and agreement of the randomization-based and asymptotic tests, sharp-null and weak-null designs}
+\label{tab:ne1_time}
+\begin{tabular}{l rrr rrr}
+\toprule
+\multicolumn{7}{l}{\emph{Panel A: computation time per replication (seconds)}} \\
+\addlinespace
+ & \multicolumn{3}{c}{RI} & \multicolumn{3}{c}{Asymptotic} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Statistic & Median & 99\% & Max & Median & 99\% & Max \\
+\midrule
+$\mathcal{T}^0$ & 1.4 & 165 & 38{,}284 & 4.4 & 6.0 & 603 \\
+$\mathcal{T}^1$ & 9.1 & 169 & 179{,}928 & 3.0 & 4.1 & 603 \\
+$\mathcal{T}^2$ & 12.3 & 377 & 38{,}679 & 3.0 & 4.1 & 603 \\
+\midrule
+\multicolumn{7}{l}{\emph{Panel B: decisions of the two tests (number of replications)}} \\
+\addlinespace
+ & Neither & Only & Only & Both & & Agree \\
+Statistic & rejects & Asymptotic & RI & reject & Total & (\%) \\
+\midrule
+$\mathcal{T}^0$ & 35{,}971 & 1 & 0 & 28 & 36{,}000 & 100.00 \\
+$\mathcal{T}^1$ & 35{,}861 & 23 & 0 & 116 & 36{,}000 & 99.94 \\
+$\mathcal{T}^2$ & 35{,}774 & 30 & 0 & 196 & 36{,}000 & 99.92 \\
+\bottomrule
+\end{tabular}
+\vspace{0.5ex}
+\begin{minipage}{0.85\textwidth}\footnotesize \emph{Notes:} All 36 designs pooled (18 sharp-null and 18 weak-null). RI: our randomization-based test. Asymptotic: the corresponding test using asymptotic critical values. $\mathcal{T}^0$ and $\mathcal{T}^1$: the test statistics introduced in (\ref{eqn:t0}) and (\ref{eqn:t1}). $\mathcal{T}^2$: the test that uses $\mathcal{T}^{2,\geq}$ in (\ref{eqn:t2geq}) under the monotone reporting condition and $\mathcal{T}^{2,\leq}$ in (\ref{eqn:t2leq}) under the reverse-monotone reporting condition.\end{minipage}
+\end{table}

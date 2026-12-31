@@ -1,0 +1,28 @@
+%% Requires \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Rejection probabilities (\%) at the 5\% level under the weak null, $\kappa=0.50$}
+\label{tab:ne1_weaknull_rej_k50}
+\begin{tabular}{cc cccc ccc ccc}
+\toprule
+ & & \multicolumn{4}{c}{Lee bounds} & \multicolumn{3}{c}{RI} & \multicolumn{3}{c}{Asymptotic} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-9}\cmidrule(lr){10-12}
+$h$ & $c$ & Lee & Lee+IM & Pretest & Pretest+IM & $\mathcal{T}^0$ & $\mathcal{T}^1$ & $\mathcal{T}^2$ & $\mathcal{T}^0$ & $\mathcal{T}^1$ & $\mathcal{T}^2$ \\
+\midrule
+1.0 & 2 & 0.1 & 0.1 & \textbf{9.3} & \textbf{9.3} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+1.0 & 5 & 2.2 & 3.4 & \textbf{34.0} & \textbf{34.0} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+1.0 & 7 & 4.0 & \textbf{6.5} & \textbf{42.9} & \textbf{42.9} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.1 \\
+\addlinespace
+1.5 & 2 & 0.6 & 0.8 & \textbf{26.5} & \textbf{26.5} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.1 \\
+1.5 & 5 & \textbf{8.5} & \textbf{10.7} & \textbf{68.8} & \textbf{68.8} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.1 \\
+1.5 & 7 & \textbf{12.5} & \textbf{14.7} & \textbf{75.8} & \textbf{75.8} & 0.0 & 0.0 & 0.1 & 0.0 & 0.0 & 0.3 \\
+\addlinespace
+2.0 & 2 & 1.0 & 2.0 & \textbf{42.4} & \textbf{42.4} & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.1 \\
+2.0 & 5 & \textbf{10.8} & \textbf{12.1} & \textbf{77.5} & \textbf{77.5} & 0.0 & 0.0 & 0.2 & 0.0 & 0.2 & 0.2 \\
+2.0 & 7 & \textbf{13.0} & \textbf{14.1} & \textbf{80.9} & \textbf{80.9} & 0.0 & 0.1 & 0.2 & 0.0 & 0.1 & 0.2 \\
+\bottomrule
+\end{tabular}
+\vspace{0.5ex}
+\begin{minipage}{0.95\textwidth}\footnotesize \emph{Notes:} $n=500$, $n_1=250$, and 1{,}000 replications per design. $h$ and $c$ index the designs: if-reporters constitute a fraction $h/\sqrt{n}$ of the units that would report under treatment, and their treated outcomes are drawn from $U[1,c]$. The always-reporters have $y(1)\sim U[0,1]$ and $y(0)\sim U[0,1]$, drawn independently, with $y(0)$ shifted by a constant so that the average treatment effect of the always-reporters is exactly zero in every design. Rejection rates exceeding the nominal 5\% level are shown in bold. Lee: the test based on the Stata command \texttt{leebounds}. Lee+IM: the same test with the Imbens--Manski correction. Pretest and Pretest+IM: Lee and Lee+IM, respectively, if a pretest at the 5\% significance level rejects the null of equal attrition rates, and the two-sample $t$-test on the outcome otherwise. RI: our randomization-based test. Asymptotic: the corresponding test using asymptotic critical values. $\mathcal{T}^0$ and $\mathcal{T}^1$: the test statistics introduced in (\ref{eqn:t0}) and (\ref{eqn:t1}). $\mathcal{T}^2$: the test that uses $\mathcal{T}^{2,\geq}$ in (\ref{eqn:t2geq}) under the monotone reporting condition and $\mathcal{T}^{2,\leq}$ in (\ref{eqn:t2leq}) under the reverse-monotone reporting condition. $\mathcal{T}^0$ uses the pretest level $\beta=0.01$; $\mathcal{T}^1$ and $\mathcal{T}^2$ use $\beta=0.005$.\end{minipage}
+\end{table}

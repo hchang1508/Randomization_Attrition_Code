@@ -1,0 +1,29 @@
+%% Requires \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Rejection probabilities (\%) at the 5\% level, $\kappa=0.50$}
+\label{tab:ne2_rej_k50}
+\begin{tabular}{c cc ccc ccc}
+\toprule
+ & \multicolumn{2}{c}{Lee bounds} & \multicolumn{3}{c}{RI} & \multicolumn{3}{c}{Asymptotic} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+$\tau$ & Lee & Lee+IM & $\mathcal{T}^0$ & $\mathcal{T}^1$ & $\mathcal{T}^2$ & $\mathcal{T}^0$ & $\mathcal{T}^1$ & $\mathcal{T}^2$ \\
+\midrule
+0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+\addlinespace
+0.1 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+0.2 & 0.5 & 1.4 & 0.0 & 0.1 & 0.1 & 0.0 & 0.1 & 0.2 \\
+0.3 & 3.0 & 5.8 & 0.1 & 1.1 & 1.5 & 0.1 & 1.4 & 1.9 \\
+0.4 & 10.0 & 18.5 & 1.0 & 4.1 & 6.1 & 1.0 & 5.2 & 8.0 \\
+0.5 & 28.7 & 40.7 & 4.5 & 14.9 & 20.0 & 4.7 & 17.0 & 23.2 \\
+0.6 & 53.9 & 66.3 & 14.3 & 34.8 & 42.2 & 15.2 & 38.2 & 46.3 \\
+0.7 & 75.8 & 85.0 & 35.2 & 58.5 & 64.7 & 36.9 & 62.0 & 68.5 \\
+0.8 & 91.5 & 95.7 & 58.1 & 78.4 & 82.9 & 59.7 & 80.7 & 85.8 \\
+0.9 & 97.3 & 99.1 & 77.7 & 91.4 & 94.2 & 78.9 & 93.0 & 95.5 \\
+1.0 & 99.6 & 99.8 & 91.6 & 97.9 & 98.9 & 91.7 & 98.3 & 99.1 \\
+\bottomrule
+\end{tabular}
+\vspace{0.5ex}
+\begin{minipage}{0.9\textwidth}\footnotesize \emph{Notes:} $n=500$, $n_1=250$, and 1{,}000 replications per design. The always-reporters have $y(0)\sim N(0,1)$ and $y(1)=y(0)+\tau$, where $\tau$ is the constant treatment effect: the row corresponding to $\tau=0$ reports size, and the remaining rows report power. Lee: the test based on the Stata command \texttt{leebounds}. Lee+IM: the same test with the Imbens--Manski correction. RI: our randomization-based test. Asymptotic: the corresponding test using asymptotic critical values. $\mathcal{T}^0$ and $\mathcal{T}^1$: the test statistics introduced in (\ref{eqn:t0}) and (\ref{eqn:t1}). $\mathcal{T}^2$: the test that uses $\mathcal{T}^{2,\geq}$ in (\ref{eqn:t2geq}) under the monotone reporting condition and $\mathcal{T}^{2,\leq}$ in (\ref{eqn:t2leq}) under the reverse-monotone reporting condition. $\mathcal{T}^0$ uses the pretest level $\beta=0.01$; $\mathcal{T}^1$ and $\mathcal{T}^2$ use $\beta=0.005$.\end{minipage}
+\end{table}

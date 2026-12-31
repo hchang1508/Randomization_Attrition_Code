@@ -1,0 +1,31 @@
+%% Requires \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Computation time and agreement of the randomization and normal-based tests}
+\label{tab:ne2_time}
+\begin{tabular}{l rrr rrr}
+\toprule
+\multicolumn{7}{l}{\emph{Panel A: computation time per replication (seconds)}} \\
+\addlinespace
+ & \multicolumn{3}{c}{RI} & \multicolumn{3}{c}{Normal} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Statistic & Median & 99\% & Max & Median & 99\% & Max \\
+\midrule
+$\mathcal{T}_0$ & 10.6 & 2{,}476 & 31{,}515 & 4.7 & 6.9 & 50.3 \\
+$\mathcal{T}_1$ & 42.2 & 1{,}593 & 21{,}011 & 3.2 & 5.6 & 46.0 \\
+$\mathcal{T}_2$ & 64.4 & 2{,}336 & 23{,}057 & 3.2 & 5.7 & 119 \\
+\midrule
+\multicolumn{7}{l}{\emph{Panel B: decisions of the two tests (number of replications)}} \\
+\addlinespace
+ & Neither & Only & Only & Both & & Agree \\
+Statistic & rejects & Normal & RI & reject & Total & (\%) \\
+\midrule
+$\mathcal{T}_0$ & 13{,}495 & 97 & 1 & 8{,}407 & 22{,}000 & 99.55 \\
+$\mathcal{T}_1$ & 11{,}721 & 232 & 0 & 10{,}047 & 22{,}000 & 98.95 \\
+$\mathcal{T}_2$ & 11{,}200 & 274 & 0 & 10{,}526 & 22{,}000 & 98.75 \\
+\bottomrule
+\end{tabular}
+\vspace{0.5ex}
+\begin{minipage}{0.85\textwidth}\footnotesize \emph{Notes:} All 22 designs pooled. RI: the randomization test. Normal: the same test with the normal-based reference distribution. $\mathcal{T}_0$ and $\mathcal{T}_1$: the test statistics introduced in (\ref{eqn:t0}) and (\ref{eqn:t1}). $\mathcal{T}_2$: the test that uses $\mathcal{T}^{2,\geq}$ in (\ref{eqn:t2geq}) under the monotone reporting condition and $\mathcal{T}^{2,\leq}$ in (\ref{eqn:t2leq}) under the reverse monotone reporting condition.\end{minipage}
+\end{table}
